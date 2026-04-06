@@ -1,0 +1,922 @@
+[
+  {
+    "name": "PM Kisan Samman Nidhi",
+    "description": "Direct income support to all farmers in India",
+    "overview": "A centrally sponsored scheme that provides direct income support to landholding farmer families",
+    "benefits": ["₹6,000 per year in three equal installments", "Financial stability for farmers", "Direct bank transfer"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 75,
+      "income": {"min": 0, "max": 500000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Farmer"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Register on PMKISAN.GOV.IN",
+    "officialLink": "https://pmkisan.gov.in",
+    "documents": ["Land records", "Bank account details", "Aadhaar card"],
+    "contactInfo": "1800-115-526 (Toll Free)"
+  },
+  {
+    "name": "Pradhan Mantri Awas Yojana",
+    "description": "Housing for all - providing affordable homes to eligible beneficiaries",
+    "overview": "Aims to address housing shortage and support eligible rural and urban poor households",
+    "benefits": ["Central assistance ranging from ₹1-1.5 lakh", "Home loan assistance", "Subsidy on interest"],
+    "eligibility": {
+      "minAge": 21,
+      "maxAge": 55,
+      "income": {"min": 0, "max": 1800000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Farmer", "Business Owner", "Salaried", "Self-employed", "Unemployed"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply through PMAYMIS portal or PMAY website",
+    "officialLink": "https://pmayuclap.gov.in",
+    "documents": ["Income certificate", "Land ownership proof", "Bank statements"],
+    "contactInfo": "1800-11-3377"
+  },
+  {
+    "name": "Ayushman Bharat",
+    "description": "Health insurance scheme covering hospitalization expenses",
+    "overview": "Provides health coverage up to ₹5 lakh per family per year for healthcare needs",
+    "benefits": ["₹5 lakh annual health insurance", "Cashless treatment", "Coverage for 1,300+ procedures"],
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 100,
+      "income": {"min": 0, "max": 500000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Check eligibility on PMJAY website or through empanelled hospitals",
+    "officialLink": "https://pmjay.gov.in",
+    "documents": ["Aadhaar card", "NREGA card or BPL card", "Family details"],
+    "contactInfo": "1800-111-565"
+  },
+  {
+    "name": "Mudra Loan Scheme",
+    "description": "Collateral-free business loans for micro-enterprises",
+    "overview": "Provides loans up to ₹10 lakh for self-employed and micro-enterprise owners",
+    "benefits": ["Loan up to ₹10 lakh", "No collateral required", "Low interest rates"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 70,
+      "income": {"min": 0, "max": 1000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Business Owner", "Self-employed"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply through participating banks and NBFCs",
+    "officialLink": "https://www.mudra.org.in",
+    "documents": ["Business plan", "Bank statements", "Identity proof"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "Startup India Seed Fund",
+    "description": "Financial support for early-stage startups",
+    "overview": "Provides funding to startups to conduct proof of concept, prototype development, and market validation",
+    "benefits": ["Seed funding up to ₹40 lakh", "Mentorship support", "Incubation facilities"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 65,
+      "income": {"min": 0, "max": 2000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Business Owner", "Self-employed"],
+      "educationLevels": ["Graduate", "Post-graduate"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply on Startup India portal with business plan",
+    "officialLink": "https://www.startupindia.gov.in",
+    "documents": ["Business plan", "Certificates of incorporation", "Educational proof"],
+    "contactInfo": "1800-11-1111"
+  },
+  {
+    "name": "Sukanya Samriddhi Yojana",
+    "description": "Savings scheme for girl child",
+    "overview": "High-interest savings scheme to ensure education and marriage expenses of a girl child",
+    "benefits": ["Interest rate 8% per annum", "Tax exemption", "Flexible withdrawal rules"],
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 10,
+      "income": {"min": 0, "max": 5000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["Female"]
+    },
+    "applicationProcess": "Open account at post office with guardian/parent",
+    "officialLink": "https://www.indiapost.gov.in",
+    "documents": ["Birth certificate of girl child", "Identity proof of parent", "Proof of address"],
+    "contactInfo": "1800-110-000"
+  },
+  {
+    "name": "National Scholarship Portal - Central Sector Scheme",
+    "description": "Scholarship for meritorious students from low-income families",
+    "overview": "Provides scholarships to economically backward students preparing for entrance exams",
+    "benefits": ["₹12,000 per year scholarship", "Exam fee waiver", "Study material support"],
+    "eligibility": {
+      "minAge": 14,
+      "maxAge": 27,
+      "income": {"min": 0, "max": 450000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student"],
+      "educationLevels": ["10th", "12th", "Graduate"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Register on scholarships.gov.in with academic documents",
+    "officialLink": "https://scholarships.gov.in",
+    "documents": ["Academic records", "Income certificate", "Caste certificate if applicable"],
+    "contactInfo": "1800-211-4357"
+  },
+  {
+    "name": "Stand-Up India",
+    "description": "Loans and mentorship for SC/ST and women entrepreneurs",
+    "overview": "Provides bank loans and mentorship to encourage entrepreneurship among reserved categories",
+    "benefits": ["Bank loan up to ₹25 lakh", "Mentorship support", "Zero collateral"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 65,
+      "income": {"min": 0, "max": 500000},
+      "categories": ["OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Business Owner", "Self-employed"],
+      "educationLevels": ["12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["Female"]
+    },
+    "applicationProcess": "Apply through participating banks using SIDBI portal",
+    "officialLink": "https://standupmitra.in",
+    "documents": ["Business plan", "Bank statements", "Identity proof"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "Atal Pension Yojana",
+    "description": "Guaranteed pension scheme for unorganized workers",
+    "overview": "Provides minimum guaranteed monthly pension after 60 years for informal sector workers",
+    "benefits": ["Monthly pension of ₹1,000 to ₹5,000", "Government co-contribution", "Pension to spouse/parents"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 40,
+      "income": {"min": 0, "max": 600000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Farmer", "Business Owner", "Self-employed"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Register through post office, bank, or payment company",
+    "officialLink": "https://www.npscra.nps.gov.in",
+    "documents": ["Aadhaar card", "Bank account details"],
+    "contactInfo": "1800-110-069"
+  },
+  {
+    "name": "Prime Minister Employment Generation Programme",
+    "description": "Subsidy for self-employment and manufacturing units",
+    "overview": "Provides subsidy and credit assistance for manufacturing and service sector units",
+    "benefits": ["Subsidy up to 35% of project cost", "Margin money assistance", "Training support"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 65,
+      "income": {"min": 0, "max": 750000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Business Owner", "Self-employed"],
+      "educationLevels": ["12th", "Graduate", "Post-graduate"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply through KVIC/KVIB with business proposal",
+    "officialLink": "https://pmegp.gov.in",
+    "documents": ["Business plan", "Educational qualifications", "Experience certificate"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "Digital India Program",
+    "description": "Digital literacy and infrastructure development",
+    "overview": "Provides resources, training, and infrastructure for digital inclusion",
+    "benefits": ["Free digital literacy training", "Computer access", "Internet connectivity support"],
+    "eligibility": {
+      "minAge": 14,
+      "maxAge": 70,
+      "income": {"min": 0, "max": 1000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Register at nearest Common Service Center",
+    "officialLink": "https://www.digitalindia.gov.in",
+    "documents": ["Identity proof", "Address proof"],
+    "contactInfo": "Varies by state"
+  },
+  {
+    "name": "Bhamashah Yojana - Rajasthan",
+    "description": "State scheme for welfare and benefit distribution",
+    "overview": "Rajasthan scheme providing direct benefit transfer and identification",
+    "benefits": ["Direct benefit transfer", "Social security benefits", "Health insurance"],
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 100,
+      "income": {"min": 0, "max": 1000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["Rajasthan"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Enroll at government offices or camps",
+    "officialLink": "https://bhamashah.rajasthan.gov.in",
+    "documents": ["Identity proof", "Address proof", "BPL certificate"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "Mahila Shakti Yojana",
+    "description": "Empowerment scheme for women",
+    "overview": "Provides skill training and income generation opportunities for women",
+    "benefits": ["Free skill training", "Income generation support", "Self-help group formation"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 60,
+      "income": {"min": 0, "max": 500000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["Female"]
+    },
+    "applicationProcess": "Apply through women development corporation",
+    "officialLink": "https://www.nduw.org",
+    "documents": ["Identity proof", "Income certificate", "Educational proof"],
+    "contactInfo": "0120-4100100"
+  },
+  {
+    "name": "Kanya Shiksha Pravesh Yojana",
+    "description": "Girls education encouragement scheme",
+    "overview": "Incentive for girls to enroll in secondary schools",
+    "benefits": ["₹3,000 for 9th grade, ₹4,000 for 10th grade", "Free books and uniforms", "Bicycle provision"],
+    "eligibility": {
+      "minAge": 12,
+      "maxAge": 18,
+      "income": {"min": 0, "max": 600000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student"],
+      "educationLevels": ["10th"],
+      "gender": ["Female"]
+    },
+    "applicationProcess": "Apply through school or government office",
+    "officialLink": "Varies by state",
+    "documents": ["School enrollment", "Income certificate"],
+    "contactInfo": "Varies by state"
+  },
+  {
+    "name": "National Family Benefit Scheme",
+    "description": "Financial assistance for BPL families losing breadwinner",
+    "overview": "Provides one-time cash assistance to families affected by death of primary earner",
+    "benefits": ["₹10,000 to ₹20,000 one-time assistance"],
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 100,
+      "income": {"min": 0, "max": 300000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply at SCCB or district social security office",
+    "officialLink": "https://nsap.nic.in",
+    "documents": ["Death certificate", "BPL certificate", "Income proof"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "Indira Gandhi National Disability Pension",
+    "description": "Social security for persons with disabilities",
+    "overview": "Monthly pension for severely disabled persons aged 18-79 years",
+    "benefits": ["₹1,000 per month minimum pension", "Healthcare benefits"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 79,
+      "income": {"min": 0, "max": 300000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply at SCCB with disability certificate",
+    "officialLink": "https://nsap.nic.in",
+    "documents": ["Disability certificate", "Income proof", "Age proof"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "Deen Dayal Upadhyaya Gramin Kaushalya Yojana",
+    "description": "Rural skill development and employment",
+    "overview": "Provides skill development training to poor rural youth",
+    "benefits": ["Free vocational training", "Placement assistance", "Monthly stipend during training"],
+    "eligibility": {
+      "minAge": 15,
+      "maxAge": 35,
+      "income": {"min": 0, "max": 600000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Unemployed"],
+      "educationLevels": ["10th", "12th", "Graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Register at block level DDUJY office",
+    "officialLink": "https://www.nrlm.gov.in",
+    "documents": ["Educational proof", "Income certificate"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "Prime Minister Jan Dhan Yojana",
+    "description": "Universal banking access scheme",
+    "overview": "Provides access to financial services with zero-balance bank accounts",
+    "benefits": ["Free bank account", "RuPay card", "Accidental death insurance"],
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 100,
+      "income": {"min": 0, "max": 1000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Open account at nearest bank",
+    "officialLink": "https://pmjdy.gov.in",
+    "documents": ["Identity proof", "Address proof"],
+    "contactInfo": "1800-110-001"
+  },
+  {
+    "name": "National Social Assistance Programme",
+    "description": "Social security for economic support",
+    "overview": "Provides economic support to vulnerable groups",
+    "benefits": ["Old age pension", "Widow assistance", "Disability support"],
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 100,
+      "income": {"min": 0, "max": 400000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply at Gram Panchayat or block office",
+    "officialLink": "https://nsap.nic.in",
+    "documents": ["Age proof", "Income certificate", "Residence proof"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "Rashtriya Swayamsevak Samaj Bima Yojana",
+    "description": "Social security for unorganized workers",
+    "overview": "Provides social security benefits to informal sector workers",
+    "benefits": ["Disability benefit", "Death benefit", "Pension"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 60,
+      "income": {"min": 0, "max": 500000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Farmer", "Business Owner", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Register through designated centers",
+    "officialLink": "https://www.unifiedportal-mp.gov.in",
+    "documents": ["Identity proof", "Income certificate"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "Pradhan Mantri Ujjwala Yojana",
+    "description": "LPG cooking gas connection for poor households",
+    "overview": "Provides free LPG cooking gas connections to BPL households",
+    "benefits": ["Free LPG connection", "₹1,600 one-time subsidy", "Safe cooking fuel"],
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 100,
+      "income": {"min": 0, "max": 400000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply at LPG distributor or online portal",
+    "officialLink": "https://www.pmujjwalayojana.com",
+    "documents": ["Identity proof", "Address proof", "BPL card"],
+    "contactInfo": "1800-833-4427"
+  },
+  {
+    "name": "Pradhan Mantri Kaushal Vikas Yojana",
+    "description": "Skill development for youth employment",
+    "overview": "Provides training in skilled trades with wage subsidies upon placement",
+    "benefits": ["Free training", "Certification", "Placement assistance", "Monthly stipend"],
+    "eligibility": {
+      "minAge": 15,
+      "maxAge": 45,
+      "income": {"min": 0, "max": 800000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Unemployed"],
+      "educationLevels": ["10th", "12th", "Graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Register at PMKVY Training Center",
+    "officialLink": "https://www.pmkvyofficial.org",
+    "documents": ["Educational proof", "Age certificate"],
+    "contactInfo": "1800-123-4357"
+  },
+  {
+    "name": "Swachh Bharat Abhiyan",
+    "description": "Sanitation and cleanliness mission",
+    "overview": "Provides subsidies for household toilets and sanitation infrastructure",
+    "benefits": ["₹12,000 subsidy for toilet construction", "Community health initiatives"],
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 100,
+      "income": {"min": 0, "max": 600000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply through Gram Panchayat or municipal office",
+    "officialLink": "https://sbm.gov.in",
+    "documents": ["Land ownership proof", "Income certificate"],
+    "contactInfo": "1800-103-3237"
+  },
+  {
+    "name": "Soil Health Card Scheme",
+    "description": "Soil analysis and fertilizer recommendations for farmers",
+    "overview": "Provides free soil testing and crop-specific nutrient recommendations",
+    "benefits": ["Free soil testing", "Personalized recommendations", "Improved crop yield"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 75,
+      "income": {"min": 0, "max": 1000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Farmer"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Register with Krishi Vigyan Kendra or agriculture office",
+    "officialLink": "https://soilhealth.dac.gov.in",
+    "documents": ["Land ownership proof", "Aadhaar card"],
+    "contactInfo": "Varies by state"
+  },
+  {
+    "name": "Paramparagat Krishi Vikas Yojana",
+    "description": "Organic farming promotion scheme",
+    "overview": "Encourages organic farming through subsidy and certification support",
+    "benefits": ["₹20,000 subsidy per hectare", "Certification support", "Training programs"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 75,
+      "income": {"min": 0, "max": 1000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Farmer"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply through agriculture department",
+    "officialLink": "https://www.parivartanyojana.gov.in",
+    "documents": ["Land documents", "Aadhaar card"],
+    "contactInfo": "Varies by state"
+  },
+  {
+    "name": "Pradhan Mantri Fasal Bima Yojana",
+    "description": "Crop insurance scheme for farmers",
+    "overview": "Provides insurance coverage against crop failure and damage",
+    "benefits": ["Crop loss compensation", "Affordable premiums", "Easy claim process"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 75,
+      "income": {"min": 0, "max": 1500000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Farmer"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Register through bank or cooperative society",
+    "officialLink": "https://pmfby.gov.in",
+    "documents": ["Land documents", "Bank account details"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "e-NAM - Electronic National Agriculture Market",
+    "description": "Digital marketplace for agricultural produce",
+    "overview": "Online trading platform connecting farmers directly with buyers",
+    "benefits": ["Direct market access", "Better prices", "Transparent pricing"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 75,
+      "income": {"min": 0, "max": 2000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Farmer"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Register on e-NAM platform",
+    "officialLink": "https://www.enam.gov.in",
+    "documents": ["Aadhaar card", "Agricultural license"],
+    "contactInfo": "1800-270-1234"
+  },
+  {
+    "name": "Pradhan Mantri Jan Arogya Yojana - Referral Bonus",
+    "description": "Health card referral incentive program",
+    "overview": "Incentive program for referrals to Ayushman Bharat scheme",
+    "benefits": ["₹100 per referral", "Cumulative rewards"],
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 100,
+      "income": {"min": 0, "max": 1000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Refer eligible beneficiaries",
+    "officialLink": "https://pmjay.gov.in",
+    "documents": ["Referral details"],
+    "contactInfo": "1800-111-565"
+  },
+  {
+    "name": "Scholarship for Higher Education",
+    "description": "Merit-based scholarship for post-graduation",
+    "overview": "Central sector scholarship for meritorious students pursuing higher education",
+    "benefits": ["₹20,000 per month scholarship", "Mentorship", "Research support"],
+    "eligibility": {
+      "minAge": 20,
+      "maxAge": 35,
+      "income": {"min": 0, "max": 500000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student"],
+      "educationLevels": ["Graduate", "Post-graduate"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply through institution or ministry website",
+    "officialLink": "https://scholarships.gov.in",
+    "documents": ["Academic records", "Entrance exam scores"],
+    "contactInfo": "1800-211-4357"
+  },
+  {
+    "name": "ASPIRE Programme - IITs",
+    "description": "Innovation and startup support from IIT Delhi",
+    "overview": "Provides incubation and mentoring support for tech startups",
+    "benefits": ["Mentorship", "Workspace access", "Seed funding support"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 45,
+      "income": {"min": 0, "max": 1000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Business Owner", "Self-employed"],
+      "educationLevels": ["Graduate", "Post-graduate"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply on ASPIRE website with business idea",
+    "officialLink": "https://iitian.org",
+    "documents": ["Business plan", "Educational certificates"],
+    "contactInfo": "011-2659-7000"
+  },
+  {
+    "name": "Atal Innovation Mission",
+    "description": "Technology innovation and entrepreneurship support",
+    "overview": "Provides innovation funding and support for technology-based startups",
+    "benefits": ["Funding up to ₹15-20 lakh", "Mentorship", "Lab access"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 50,
+      "income": {"min": 0, "max": 1500000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Business Owner", "Self-employed"],
+      "educationLevels": ["Graduate", "Post-graduate"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply on AIM portal",
+    "officialLink": "https://aim.gov.in",
+    "documents": ["Business plan", "Certificates"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "Women-Focused Schemes - NULM",
+    "description": "Urban skills and livelihoods for women",
+    "overview": "Provides urban livelihood support and entrepreneurship training",
+    "benefits": ["Free skill training", "Working capital loan up to ₹2 lakh", "Monthly stipend"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 55,
+      "income": {"min": 0, "max": 600000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Self-employed"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["Female"]
+    },
+    "applicationProcess": "Register at NULM office or training center",
+    "officialLink": "https://nulm.gov.in",
+    "documents": ["Identity proof", "Income certificate"],
+    "contactInfo": "1800-188-1111"
+  },
+  {
+    "name": "International Scholarships for Doctoral Studies",
+    "description": "Full scholarship for PhD studies abroad",
+    "overview": "Fully funded scholarships for Indian PhD students in foreign universities",
+    "benefits": ["Full tuition coverage", "Monthly stipend", "Travel allowance"],
+    "eligibility": {
+      "minAge": 22,
+      "maxAge": 35,
+      "income": {"min": 0, "max": 800000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student"],
+      "educationLevels": ["Post-graduate"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply through ministry or institution",
+    "officialLink": "https://scholarships.gov.in",
+    "documents": ["Academic records", "TOEFL/IELTS scores"],
+    "contactInfo": "011-2300-7000"
+  },
+  {
+    "name": "Vocational Education Scholarships",
+    "description": "Scholarship for ITI course students",
+    "overview": "Merit and means-based scholarships for ITI students",
+    "benefits": ["₹9,000-₹18,000 per year", "Books and uniform", "Placement assistance"],
+    "eligibility": {
+      "minAge": 14,
+      "maxAge": 30,
+      "income": {"min": 0, "max": 400000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student"],
+      "educationLevels": ["10th", "12th", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply through ITI institution",
+    "officialLink": "https://www.itivedc.org",
+    "documents": ["Academic records", "Income proof"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "Post Matric Scholarship - SC/ST",
+    "description": "Higher education scholarship for reserved categories",
+    "overview": "Scholarship for SC/ST students pursuing post-matric education",
+    "benefits": ["Full or partial tuition fee", "Stipend", "Book grant"],
+    "eligibility": {
+      "minAge": 14,
+      "maxAge": 35,
+      "income": {"min": 0, "max": 800000},
+      "categories": ["SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student"],
+      "educationLevels": ["12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply through school/college",
+    "officialLink": "https://scholarships.gov.in",
+    "documents": ["Caste certificate", "Academic records"],
+    "contactInfo": "1800-211-4357"
+  },
+  {
+    "name": "Former Soldier Rehabilitation Scheme",
+    "description": "Support for retired military personnel",
+    "overview": "Pension, healthcare, and rehabilitation support for ex-servicemen",
+    "benefits": ["Disability pension", "Healthcare facilities", "Employment assistance"],
+    "eligibility": {
+      "minAge": 35,
+      "maxAge": 100,
+      "income": {"min": 0, "max": 500000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Salaried"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply at Ministry of Defence or local authority",
+    "officialLink": "https://www.mod.gov.in",
+    "documents": ["Service records", "Discharge papers"],
+    "contactInfo": "011-2300-2948"
+  },
+  {
+    "name": "National Apprenticeship Scheme",
+    "description": "Work-based learning with on-the-job training",
+    "overview": "Combines classroom learning with practical work experience",
+    "benefits": ["Monthly stipend", "Industrial skill training", "Job placement"],
+    "eligibility": {
+      "minAge": 14,
+      "maxAge": 40,
+      "income": {"min": 0, "max": 600000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student"],
+      "educationLevels": ["10th", "12th", "Graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply through training institute or employer",
+    "officialLink": "https://apprenticeshipindia.gov.in",
+    "documents": ["Educational proof", "Age certificate"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "Senior Citizen Medical Insurance",
+    "description": "Health insurance scheme for senior citizens",
+    "overview": "Special health insurance for persons above 60 years",
+    "benefits": ["Comprehensive health coverage", "Cashless treatment", "Critical illness coverage"],
+    "eligibility": {
+      "minAge": 60,
+      "maxAge": 100,
+      "income": {"min": 0, "max": 1000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply at insurance office or online",
+    "officialLink": "https://www.indiapost.gov.in",
+    "documents": ["Age proof", "Identity proof"],
+    "contactInfo": "1800-110-000"
+  },
+  {
+    "name": "Agricultural Loan Waiver Scheme",
+    "description": "Debt relief for distressed farmers",
+    "overview": "Provides loan forgiveness for eligible farmers facing financial hardship",
+    "benefits": ["100% loan waiver", "Fresh credit availability"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 75,
+      "income": {"min": 0, "max": 1000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Farmer"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Apply through bank with documents",
+    "officialLink": "Varies by state",
+    "documents": ["Loan agreement", "Land documents"],
+    "contactInfo": "Varies by state"
+  },
+  {
+    "name": "Grievance Redressal - Public Services",
+    "description": "Support system for complaint resolution",
+    "overview": "Helps in grievance redressal and complaint resolution regarding government services",
+    "benefits": ["Free complaint filing", "Quick resolution", "Compensation if applicable"],
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 100,
+      "income": {"min": 0, "max": 1000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "File complaint on PGRAMS portal",
+    "officialLink": "https://pgrams.gov.in",
+    "documents": ["Complaint details", "Supporting documents"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "Domestic Violence Support Scheme",
+    "description": "Legal and financial support for abuse victims",
+    "overview": "Provides emergency assistance and legal support to domestic violence victims",
+    "benefits": ["Emergency shelter", "Legal assistance", "Financial compensation"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 65,
+      "income": {"min": 0, "max": 600000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["Female"]
+    },
+    "applicationProcess": "Contact nearest women's cell or NGO",
+    "officialLink": "https://wcd.nic.in",
+    "documents": ["Identity proof", "FIR if available"],
+    "contactInfo": "1091"
+  },
+  {
+    "name": "Integrated Child Development Services - ICDS",
+    "description": "Nutrition and early childhood development",
+    "overview": "Provides nutrition, health, and early education for children 0-6 years",
+    "benefits": ["Supplementary nutrition", "Health checkups", "Pre-school education"],
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 6,
+      "income": {"min": 0, "max": 800000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Register at ICDS center",
+    "officialLink": "https://icds-wcd.nic.in",
+    "documents": ["Birth certificate", "Aadhaar card"],
+    "contactInfo": "Varies by state"
+  },
+  {
+    "name": "Public Distribution System - PDS",
+    "description": "Subsidized food grain distribution",
+    "overview": "Provides subsidized rice, wheat, and sugar to BPL and APL families",
+    "benefits": ["Subsidized food grains at ₹3 per kg", "Fair price shop access"],
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 100,
+      "income": {"min": 0, "max": 600000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Get ration card from district office",
+    "officialLink": "https://nfsa.gov.in",
+    "documents": ["Identity proof", "Address proof"],
+    "contactInfo": "Varies by state"
+  },
+  {
+    "name": "Mid Day Meal Scheme",
+    "description": "Nutritious meal for school children",
+    "overview": "Provides free meals to school children in government institutions",
+    "benefits": ["One nutritious meal daily", "Improved nutrition", "Better attendance"],
+    "eligibility": {
+      "minAge": 6,
+      "maxAge": 14,
+      "income": {"min": 0, "max": 1000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student"],
+      "educationLevels": ["10th"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Automatic enrollment in government schools",
+    "officialLink": "https://mdm.nic.in",
+    "documents": ["School enrollment"],
+    "contactInfo": "Varies by state"
+  },
+  {
+    "name": "Pradhan Mantri Matritva Vandana Yojana",
+    "description": "Cash assistance for pregnant women",
+    "overview": "Direct cash transfer to pregnant and lactating mothers",
+    "benefits": ["₹5,000 cash assistance", "Health incentives"],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 50,
+      "income": {"min": 0, "max": 600000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["Female"]
+    },
+    "applicationProcess": "Apply at ANGANWADI center during pregnancy",
+    "officialLink": "https://pmmvy.nic.in",
+    "documents": ["Pregnancy certificate", "Aadhaar card"],
+    "contactInfo": "1800-180-1111"
+  },
+  {
+    "name": "National Health Mission - Rural Health",
+    "description": "Healthcare delivery in rural areas",
+    "overview": "Ensures access to healthcare services and medicine in rural regions",
+    "benefits": ["Free healthcare at primary centers", "Free medicines", "Ambulance service"],
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 100,
+      "income": {"min": 0, "max": 1000000},
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["All"],
+      "professions": ["Student", "Farmer", "Business Owner", "Unemployed", "Salaried", "Self-employed", "Other"],
+      "educationLevels": ["10th", "12th", "Graduate", "Post-graduate", "Diploma"],
+      "gender": ["All"]
+    },
+    "applicationProcess": "Visit nearest health center",
+    "officialLink": "https://nrhm.gov.in",
+    "documents": ["Identity proof"],
+    "contactInfo": "1800-180-1111"
+  }
+]
