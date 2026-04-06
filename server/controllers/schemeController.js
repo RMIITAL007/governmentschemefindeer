@@ -49,8 +49,17 @@ exports.findEligibleSchemes = async (req, res) => {
       educationLevel
     };
 
-    const newUser = new User(userProfile);
-    await newUser.save();
+    // Persist profile for basic analytics, but never block eligibility results on write errors.
+    try {
+      const newUser = new User(userProfile);
+      await newUser.save();
+    } catch (saveError) {
+      if (saveError?.code === 11000) {
+        console.warn('User profile not saved due to duplicate index conflict:', saveError.message);
+      } else {
+        console.warn('User profile save skipped:', saveError.message);
+      }
+    }
 
     const schemes = await Scheme.find();
 

@@ -24,6 +24,27 @@ function printRishitMittal24BCT0068StartupLine(label, value) {
   console.log(`${label}: ${value} | ${rishitMittal24BCT0068OwnerSignature}`);
 }
 
+async function cleanupLegacyUserIndexes() {
+  try {
+    const db = mongoose.connection.db;
+    if (!db) return;
+
+    const collections = await db.listCollections({ name: 'users' }).toArray();
+    if (!collections.length) return;
+
+    const usersCollection = db.collection('users');
+    const indexes = await usersCollection.indexes();
+    const hasLegacyEmailIndex = indexes.some((index) => index.name === 'email_1');
+
+    if (hasLegacyEmailIndex) {
+      await usersCollection.dropIndex('email_1');
+      printRishitMittal24BCT0068StartupLine('Dropped legacy users index', 'email_1');
+    }
+  } catch (error) {
+    console.warn('Could not clean up legacy users indexes:', error.message);
+  }
+}
+
 rishitMittal24BCT0068ServerApp.use(cors({
   origin(origin, callback) {
     if (!origin || rishitMittal24BCT0068AllowedOrigins.includes(origin)) {
@@ -40,7 +61,10 @@ mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/gov-schem
   useNewUrlParser: true,
   useUnifiedTopology: true,
 })
-.then(() => printRishitMittal24BCT0068StartupLine('MongoDB connected', 'yes'))
+.then(async () => {
+  printRishitMittal24BCT0068StartupLine('MongoDB connected', 'yes');
+  await cleanupLegacyUserIndexes();
+})
 .catch(err => console.log('✗ MongoDB connection error:', err));
 
 rishitMittal24BCT0068ServerApp.use('/api/schemes', schemeRoutes);
